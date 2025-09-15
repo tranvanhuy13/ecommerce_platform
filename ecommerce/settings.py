@@ -40,7 +40,7 @@ DJANGO_APPS = [
     "rest_framework",
 ]
 
-PROJECT_APPS = ["ecp_auth"]
+PROJECT_APPS = ["ecp_auth", "ecp_shop"]
 
 CORS_APPS = [
     "corsheaders",

@@ -5,6 +5,4 @@ from .views import UserAuthViewSet
 router = DefaultRouter()
 router.register(r"auth", UserAuthViewSet, basename="user-auth")
 
-urlpatterns = [
-    path("", include(router.urls)),
-]
+urlpatterns = router.urls
